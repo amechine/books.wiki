@@ -1,3 +1,5 @@
+Copyright @1995 by Roger Lowenstein
+
 ## Contents Highlights
 
 ### Introduction
