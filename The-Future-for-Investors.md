@@ -1,4 +1,4 @@
-by Jeremy J. Siegel
+Copyright @2005 by Jeremy J. Siegel
 
 ## Uncovering the Growth Trap
 
