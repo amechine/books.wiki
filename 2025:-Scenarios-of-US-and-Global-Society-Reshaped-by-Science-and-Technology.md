@@ -1,18 +1,35 @@
-Copyright @1996 by Joseph F. Coates, John B. Mahaffie, and Andy Hines
+Copyright @1997 by Joseph F. Coates, John B. Mahaffie, and Andy Hines
 
 ## Global Population
 
-### World 1 : Affluent World
+Prediction: 8.4 billion
+Fact: 8.19 ~ 8.23 billion
 
-Affluent nations including the United States, Japan, and parts of Western Europe, characterized by high tech integration, advanced medicine, and a median age around 42.
+### World 1 : Affluent World
+Affluent nations including the United States, Japan, and parts of Western Europe, characterized by high tech integration, advanced medicine.
+
+Prediction: population of 1.3 billion; median age around 42
+Fact: population of 1.29 billion ("More Developed Regions") median age of 43.1 
 
 ### World 2 : Middle World
-
 A massive global middle class where resources and immediate needs remain roughly in balance.
 
-### World 3 : Destitute World
+Prediction: population of 5.1 billion
 
+### World 3 : Destitute World
 Destitute or developing regions facing severe resource stress, disaster threats, and poverty
+
+Prediction: population of 2.0 billion
+
+Fact: population of 6.8 ~ 7.04 (developing world including World 2 & 3) 
+
+## Drivers of Change
+
+### 1. Information Technology
+### 2. Materials Science
+### 3. Genetics
+### 4. Energy Systems
+
 
 ## Trends in the U.S
 
@@ -22,14 +39,6 @@ Destitute or developing regions facing severe resource stress, disaster threats,
 
 • Envisioned real per capita income in the U.S. doubling compared to 1995 levels through steady annual economic growth.
 
-## Drivers of Change
-
-Five primary forces were identified
-1. Information Technology
-2. Materials Science
-3. Genetics / Biotechnology
-4. Energy Systems
-5. Environmentalism & Sustainability
 
 
 ## 83 very likely-to-be-true statements
