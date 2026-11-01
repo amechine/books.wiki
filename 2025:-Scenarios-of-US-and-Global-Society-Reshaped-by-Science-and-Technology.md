@@ -17,7 +17,9 @@ Destitute or developing regions facing severe resource stress, disaster threats,
 ## Trends in the U.S
 
 • Projected a massive shift toward remote or off-site work, estimating roughly 40% of the U.S. workforce operating outside traditional central offices.
+
 • Anticipated wider adoption of decentralized or alternative energy, predicting about 16% of U.S. homes utilizing solar panels.
+
 • Envisioned real per capita income in the U.S. doubling compared to 1995 levels through steady annual economic growth.
 
 ## Drivers of Change
@@ -36,5 +38,5 @@ Five primary forces were identified
 
 Fact: wrong
 
-## 23 possible but less likely statements
+## 24 possible but less likely statements
 
