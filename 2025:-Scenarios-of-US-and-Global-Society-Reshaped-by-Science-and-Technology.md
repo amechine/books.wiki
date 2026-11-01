@@ -2,15 +2,15 @@ Copyright @1996 by Joseph F. Coates, John B. Mahaffie, and Andy Hines
 
 ## Global Population
 
-### World 1
+### World 1 : Affluent World
 
 Affluent nations including the United States, Japan, and parts of Western Europe, characterized by high tech integration, advanced medicine, and a median age around 42.
 
-### World 2
+### World 2 : Middle World
 
 A massive global middle class where resources and immediate needs remain roughly in balance.
 
-### World 3
+### World 3 : Destitute World
 
 Destitute or developing regions facing severe resource stress, disaster threats, and poverty
 
